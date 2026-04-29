@@ -1,0 +1,11 @@
+question_text,optionA,optionB,optionC,optionD,correct_answer
+"What is a mutex?","A lock","A thread","A process","A semaphore","A"
+"Which of the following avoids priority inversion?","Priority Ceiling Protocol","Mutex","Semaphore","Spinlock","A"
+"What is a dead lock?","A sleeping thread","Circular wait for resources","A CPU halted","A terminated process","B"
+"What does a condition variable do?","Locks a variable","Wait for a specific condition/event","Terminate a thread","Allocate memory","B"
+"What is starvation?","Process never gets CPU time","Memory limit exceeded","Disk full","Thread finishes fast","A"
+"Which call terminates a thread in POSIX?","pthread_exit","pthread_join","pthread_create","pthread_cancel","A"
+"What is a Semaphore?","An integer variable for signaling","A specific lock","A process","A thread","A"
+"Thrashing occurs when?","Too much time is spent paging","CPU is idle","No memory available","Threads are sleeping","A"
+"What is context switching?","Saving/Restoring process state","Closing an app","Formatting disk","Killing a process","A"
+"Which scheduling algorithm gives equal time to processes?","Round Robin","FCFS","SJF","Priority Scheduling","A"
